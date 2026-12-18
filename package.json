@@ -85,7 +85,7 @@
     "glob": "15.0.5",
     "install": "^0.13.0",
     "jsdoc": "^4.0.5",
-    "linkify-it": "6.1.1",
+    "linkify-it": "6.1.2",
     "lodash": "^4.18.1",
     "markdown-it": "15.1.0",
     "picomatch": "4.0.7",
