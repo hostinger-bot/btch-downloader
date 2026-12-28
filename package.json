@@ -80,7 +80,7 @@
     "brace-expansion": "5.1.6",
     "btch-http": "^2.0.3",
     "clean-jsdoc-theme": "4.3.0",
-    "diff": "9.0.0",
+    "diff": "10.0.1",
     "esbuild": "^0.28.0",
     "glob": "15.0.9",
     "install": "^0.13.0",
