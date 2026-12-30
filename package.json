@@ -82,7 +82,7 @@
     "clean-jsdoc-theme": "4.3.0",
     "diff": "10.0.1",
     "esbuild": "^0.28.0",
-    "glob": "15.0.14",
+    "glob": "15.0.16",
     "install": "^0.13.0",
     "jsdoc": "^4.0.5",
     "linkify-it": "6.1.2",
