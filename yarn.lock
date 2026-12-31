@@ -4664,10 +4664,10 @@ markdown-it-anchor@^8.6.7:
   resolved "https://registry.npmjs.org/markdown-it-anchor/-/markdown-it-anchor-8.6.7.tgz"
   integrity sha512-FlCHFwNnutLgVTflOYHPW2pPcl2AACqVzExlkGQNsi4CJgqOHN7YTgDd4LuhgN1BFO3TS0vLAruV1Td6dwWPJA==
 
-markdown-it@15.2.1:
-  version "15.2.1"
-  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.2.1.tgz#490e58a48c988f37c1fe0a54362613018b84d2ae"
-  integrity sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==
+markdown-it@15.2.2:
+  version "15.2.2"
+  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.2.2.tgz#4a7a4a27d5ed9df9b2fa1cf7cdd34f3206b545e3"
+  integrity sha512-pGN/uzpFJntXypDJ9SCeQaeDqppePXLyoXEjLWG1d0M5HEkMWCXyAG41SDoWZN80alIzb7HnbURo4ixRWiV32A==
   dependencies:
     argparse "^3.0.4"
     entities "^8.1.0"
